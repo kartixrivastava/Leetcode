@@ -80,6 +80,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [2161-partition-array-according-to-given-pivot](https://github.com/kartixrivastava/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/kartixrivastava/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/kartixrivastava/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/kartixrivastava/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/kartixrivastava/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2714-left-and-right-sum-differences](https://github.com/kartixrivastava/Leetcode-/tree/master/2714-left-and-right-sum-differences) |
 | [2722-prime-in-diagonal](https://github.com/kartixrivastava/Leetcode-/tree/master/2722-prime-in-diagonal) |
@@ -434,6 +435,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0724-find-pivot-index](https://github.com/kartixrivastava/Leetcode-/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kartixrivastava/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1872-stone-game-viii](https://github.com/kartixrivastava/Leetcode/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/kartixrivastava/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2714-left-and-right-sum-differences](https://github.com/kartixrivastava/Leetcode-/tree/master/2714-left-and-right-sum-differences) |
 | [3903-smallest-stable-index-i](https://github.com/kartixrivastava/Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Number Theory
