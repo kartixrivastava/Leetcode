@@ -43,6 +43,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0717-1-bit-and-2-bit-characters](https://github.com/kartixrivastava/Leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0724-find-pivot-index](https://github.com/kartixrivastava/Leetcode-/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/kartixrivastava/Leetcode/tree/master/0766-toeplitz-matrix) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/kartixrivastava/Leetcode/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0861-flipping-an-image](https://github.com/kartixrivastava/Leetcode-/tree/master/0861-flipping-an-image) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/kartixrivastava/Leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0941-valid-mountain-array](https://github.com/kartixrivastava/Leetcode/tree/master/0941-valid-mountain-array) |
@@ -440,6 +441,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/kartixrivastava/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/kartixrivastava/Leetcode-/tree/master/0724-find-pivot-index) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/kartixrivastava/Leetcode/tree/master/0798-smallest-rotation-with-highest-score) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kartixrivastava/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1872-stone-game-viii](https://github.com/kartixrivastava/Leetcode/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/kartixrivastava/Leetcode/tree/master/2256-minimum-average-difference) |
