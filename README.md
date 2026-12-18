@@ -312,6 +312,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0342-power-of-four](https://github.com/kartixrivastava/Leetcode-/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/kartixrivastava/Leetcode-/tree/master/0476-number-complement) |
 | [0861-flipping-an-image](https://github.com/kartixrivastava/Leetcode-/tree/master/0861-flipping-an-image) |
+| [1009-complement-of-base-10-integer](https://github.com/kartixrivastava/Leetcode/tree/master/1009-complement-of-base-10-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/kartixrivastava/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/kartixrivastava/Leetcode/tree/master/1835-find-xor-sum-of-all-pairs-bitwise-and) |
 | [3093-sum-of-values-at-indices-with-k-set-bits](https://github.com/kartixrivastava/Leetcode-/tree/master/3093-sum-of-values-at-indices-with-k-set-bits) |
