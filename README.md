@@ -171,6 +171,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartixrivastava/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/kartixrivastava/Leetcode/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/kartixrivastava/Leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/kartixrivastava/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0866-prime-palindrome](https://github.com/kartixrivastava/Leetcode/tree/master/0866-prime-palindrome) |
 | [0878-nth-magical-number](https://github.com/kartixrivastava/Leetcode/tree/master/0878-nth-magical-number) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/kartixrivastava/Leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -319,6 +320,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0338-counting-bits](https://github.com/kartixrivastava/Leetcode-/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/kartixrivastava/Leetcode-/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/kartixrivastava/Leetcode-/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/kartixrivastava/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0861-flipping-an-image](https://github.com/kartixrivastava/Leetcode-/tree/master/0861-flipping-an-image) |
 | [1009-complement-of-base-10-integer](https://github.com/kartixrivastava/Leetcode/tree/master/1009-complement-of-base-10-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/kartixrivastava/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
@@ -582,6 +584,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0226-invert-binary-tree](https://github.com/kartixrivastava/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/kartixrivastava/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kartixrivastava/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/kartixrivastava/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/kartixrivastava/Leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -594,6 +597,7 @@ This repository contains my solutions to various LeetCode problems, written in C
 | [0199-binary-tree-right-side-view](https://github.com/kartixrivastava/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/kartixrivastava/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kartixrivastava/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/kartixrivastava/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/kartixrivastava/Leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Sliding Window
 |  |
